@@ -302,7 +302,9 @@ Expand a category to view screenshots. Click a name or thumbnail to open the ful
 
 <tr><td>Street Light Zones</td><td><img width="1920" height="1080" alt="Screenshot (783)" src="https://github.com/user-attachments/assets/b5dac66a-4d4a-4710-b2e7-738390e8ad52" /></td></tr>
 
-<tr><td>Live System Status</td><td>Screenshot to be added</td></tr>
+<tr><td>Live System Status</td><td><img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/add6213d-d0d0-4940-b395-608a62545e57" /><img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b80ec047-4dcb-4a6e-8456-513834057a4e" />
+
+</td></tr>
 </table>
 </details>
 
