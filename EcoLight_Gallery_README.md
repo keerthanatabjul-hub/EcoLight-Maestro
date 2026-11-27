@@ -316,19 +316,12 @@ Expand a category to view screenshots. Click a name or thumbnail to open the ful
 <tr><td><a href="media/mobile/live-data.png"><img width="720" height="1600" alt="mqtt_mobile_monitor" src="https://github.com/user-attachments/assets/61332b94-6881-4190-a255-e95f2034e0c3" />
 </a></td><td><a href="media/mobile/live-data.png"><img
  src="media/mobile/live-data.png" alt=
+
 <tr>
-  <td>
-    <a href="media/mobile/live-data.png">
-      Mobile MQTT Live Data
-    </a>
-  </td>
-  <td>
-    <a href="media/mobile/live-data.png">
-      <img src="media/mobile/live-data.png" width="150">
-    </a>
-  </td>
+<td><a href="https://github.com/user-attachments/assets/61332b94-6881-4190-a255-e95f2034e0c3">Mobile MQTT Live Data</a></td>
+<td><a href="https://github.com/user-attachments/assets/61332b94-6881-4190-a255-e95f2034e0c3"><img src="https://github.com/user-attachments/assets/61332b94-6881-4190-a255-e95f2034e0c3" width="150" alt="Mobile MQTT Live Data"></a></td>
 </tr>
- width="150"></a></td></tr>
+
 </table>
 </details>
 
