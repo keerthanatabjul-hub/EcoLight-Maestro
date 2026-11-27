@@ -326,7 +326,7 @@ Actual prototype screenshots supplied during development.
 
 ### Mobile MQTT monitoring
 
-<img src="media/mobile-mqtt.png" alt="Mobile MQTT monitoring" width="650">
+<img width="720" height="1600" alt="mqtt_mobile_monitor" src="https://github.com/user-attachments/assets/342a2fdf-a232-4da1-9217-f7c28dca4dc0" />
 
 ## 🚀 Future Enhancements
 - Authenticated MQTT with TLS encryption and private broker.
