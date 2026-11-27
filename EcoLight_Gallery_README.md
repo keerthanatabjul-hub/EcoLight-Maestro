@@ -336,10 +336,14 @@ Expand a category to view screenshots. Click a name or thumbnail to open the ful
 <br>
 <table>
 <tr><th>Screenshot</th><th>Preview</th></tr>
-<tr><td><a href="media/thresholds/threshold-old.jpg">Existing threshold values</a></td><td><a href="media/thresholds/threshold-old.jpg"><img src="media/thresholds/threshold-old.jpg" alt="Existing threshold values" width="150"></a></td></tr>
-<tr><td><a href="media/thresholds/threshold-t100.jpg">T100 editing</a></td><td><a href="media/thresholds/threshold-t100.jpg"><img src="media/thresholds/threshold-t100.jpg" alt="T100 editing" width="150"></a></td></tr>
-<tr><td><a href="media/thresholds/threshold-t60.jpg">T60 editing</a></td><td><a href="media/thresholds/threshold-t60.jpg"><img src="media/thresholds/threshold-t60.jpg" alt="T60 editing" width="150"></a></td></tr>
-<tr><td><a href="media/thresholds/threshold-t30.jpg">T30 editing</a></td><td><a href="media/thresholds/threshold-t30.jpg"><img src="media/thresholds/threshold-t30.jpg" alt="T30 editing" width="150"></a></td></tr>
+<tr><td><a href="media/thresholds/threshold-old.jpg">Existing threshold values</a></td><td><a href="media/thresholds/threshold-old.jpg"><img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5bf2ecd9-7950-484c-bf5d-c8846c1b0dcd" />
+</a></td></tr>
+<tr><td><a href="media/thresholds/threshold-t100.jpg">T100 editing</a></td><td><a href="media/thresholds/threshold-t100.jpg"><img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3f3fbc8d-e04b-4868-b57d-29c7a807f1e5" />
+</a></td></tr>
+<tr><td><a href="media/thresholds/threshold-t60.jpg">T60 editing</a></td><td><a href="media/thresholds/threshold-t60.jpg"><img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9fa1b7ec-eb67-4c0e-8fba-d0384e9e0215" />
+</a></td></tr>
+<tr><td><a href="media/thresholds/threshold-t30.jpg">T30 editing</a></td><td><a href="media/thresholds/threshold-t30.jpg"><img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ca651c73-5ba7-4be4-bccb-3c62934de10d" />
+</a></td></tr>
 <tr><td><a href="media/thresholds/calibration-updated.jpg">Calibration confirmation</a></td><td><a href="media/thresholds/calibration-updated.jpg"><img src="media/thresholds/calibration-updated.jpg" alt="Calibration confirmation" width="150"></a></td></tr>
 </table>
 </details>
@@ -349,7 +353,8 @@ Expand a category to view screenshots. Click a name or thumbnail to open the ful
 <br>
 <table>
 <tr><th>Screenshot</th><th>Preview</th></tr>
-<tr><td><a href="media/scheduling/on-time-saved.jpg">ON time saved</a></td><td><a href="media/scheduling/on-time-saved.jpg"><img src="media/scheduling/on-time-saved.jpg" alt="ON time saved" width="150"></a></td></tr>
+<tr><td><a href="media/scheduling/on-time-saved.jpg">ON time saved</a></td><td><a href="media/scheduling/on-time-saved.jpg"><img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e66ee05d-259d-43ff-a1d5-906469b69beb" />
+</a></td></tr>
 </table>
 </details>
 
@@ -368,9 +373,12 @@ Expand a category to view screenshots. Click a name or thumbnail to open the ful
 <br>
 <table>
 <tr><th>Screenshot</th><th>Preview</th></tr>
-<tr><td><a href="media/simulation/circuit.jpg">Complete circuit</a></td><td><a href="media/simulation/circuit.jpg"><img src="media/simulation/circuit.jpg" alt="Complete circuit" width="150"></a></td></tr>
-<tr><td><a href="media/simulation/uart-status.jpg">UART status and ADC reading</a></td><td><a href="media/simulation/uart-status.jpg"><img src="media/simulation/uart-status.jpg" alt="UART status and ADC reading" width="150"></a></td></tr>
-<tr><td><a href="media/simulation/i2c-debug.jpg">I2C debugger and status telemetry</a></td><td><a href="media/simulation/i2c-debug.jpg"><img src="media/simulation/i2c-debug.jpg" alt="I2C debugger and status telemetry" width="150"></a></td></tr>
+<tr><td><a href="media/simulation/circuit.jpg">Complete circuit</a></td><td><a href="media/simulation/circuit.jpg"><img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/47634ea4-a6bb-4c2b-9b19-89fc44b859f2" />
+</a></td></tr>
+<tr><td><a href="media/simulation/uart-status.jpg">UART status and ADC reading</a></td><td><a href="media/simulation/uart-status.jpg"><img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6cb08f44-8b8d-453d-8f0e-9e787cc160ef" />
+</a></td></tr>
+<tr><td><a href="media/simulation/i2c-debug.jpg">I2C debugger and status telemetry</a></td><td><a href="media/simulation/i2c-debug.jpg"><img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a58f16ce-4052-4cd4-b825-39baaeae6088" />
+</a></td></tr>
 </table>
 </details>
 
