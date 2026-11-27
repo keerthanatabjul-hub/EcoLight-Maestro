@@ -297,9 +297,10 @@ Expand a category to view screenshots. Click a name or thumbnail to open the ful
 <br>
 <table>
 <tr><th>Screenshot</th><th>Preview</th></tr>
-<tr><td>ADC History</td><td>Screenshot to be added</td></tr><img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/18c77d31-47f5-4da1-945f-b849f3c61293" />
+<tr><td>ADC History</td><td><img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a10d960f-0eda-4956-b947-1c2d21d055e9" />
+</td></tr>
 
-<tr><td>Street Light Zones</td><td>Screenshot to be added</td></tr><img width="1920" height="1080" alt="Screenshot (783)" src="https://github.com/user-attachments/assets/b5dac66a-4d4a-4710-b2e7-738390e8ad52" />
+<tr><td>Street Light Zones</td><td><img width="1920" height="1080" alt="Screenshot (783)" src="https://github.com/user-attachments/assets/b5dac66a-4d4a-4710-b2e7-738390e8ad52" /></td></tr>
 
 <tr><td>Live System Status</td><td>Screenshot to be added</td></tr>
 </table>
