@@ -328,6 +328,11 @@ Actual prototype screenshots supplied during development.
 
 <img width="720" height="1600" alt="mqtt_mobile_monitor" src="https://github.com/user-attachments/assets/342a2fdf-a232-4da1-9217-f7c28dca4dc0" />
 
+### Desktop MQTT monitoring
+
+<img width="1920" height="1080" alt="Screenshot (784)" src="https://github.com/user-attachments/assets/f5566334-5aae-4f39-8e9b-46be95931410" />
+<img width="1920" height="1080" alt="Screenshot (783)" src="https://github.com/user-attachments/assets/b91fdae5-b447-40ba-8fd6-96269b6e7683" />
+
 ## 🚀 Future Enhancements
 - Authenticated MQTT with TLS encryption and private broker.
 - Robust Wi-Fi reconnection and offline telemetry buffering.
