@@ -313,8 +313,7 @@ Expand a category to view screenshots. Click a name or thumbnail to open the ful
 <br>
 <table>
 <tr><th>Screenshot</th><th>Preview</th></tr>
-<tr><td><a href="media/mobile/live-data.png">Live MQTT telemetry and subscription</a></td><td><a href="media/mobile/live-data.png"><img<img width="1920" height="1080" alt="Screenshot (783)" src="https://github.com/user-attachments/assets/5d615d63-b3e9-44b3-be57-0be7b757dafc" />
-<img width="1920" height="1080" alt="Screenshot (783)" src="https://github.com/user-attachments/assets/05d58014-4460-4576-b8e5-f8e0138f26f2" />
+<tr><td><a href="media/mobile/live-data.png">Live MQTT telemetry and subscription</a></td><td><a href="media/mobile/live-data.png"><img
  src="media/mobile/live-data.png" alt="Live MQTT telemetry and subscription" width="150"></a></td></tr>
 </table>
 </details>
