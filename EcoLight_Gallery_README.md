@@ -358,7 +358,8 @@ Expand a category to view screenshots. Click a name or thumbnail to open the ful
 <br>
 <table>
 <tr><th>Screenshot</th><th>Preview</th></tr>
-<tr><td><a href="media/security/password-entry.jpg">Password entry</a></td><td><a href="media/security/password-entry.jpg"><img src="media/security/password-entry.jpg" alt="Password entry" width="150"></a></td></tr>
+<tr><td><a href="media/security/password-entry.jpg">Password entry</a></td><td><a href="media/security/password-entry.jpg"><img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/32448d1f-35ff-4fac-b4f9-898f8db3a4ce" />
+</a></td></tr>
 </table>
 </details>
 
